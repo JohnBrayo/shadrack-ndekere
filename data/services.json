@@ -1,0 +1,193 @@
+{
+  "items": [
+    {
+      "slug": "auditing",
+      "title": "Auditing",
+      "summary": "Internal and external audits, financial reviews, compliance checks and risk assessments.",
+      "tagline": "Financial integrity, verified.",
+      "intro": "Independent audit work you can hand to a bank, a board or a regulator without a second thought. We review the numbers, test the controls, and give you a report that tells the truth — not one that flatters.",
+      "included": [
+        "Internal audit and control testing",
+        "External audit support and preparation",
+        "Financial statement review",
+        "Compliance and regulatory checks",
+        "Risk assessment and mitigation planning",
+        "Forensic audit and fraud investigation"
+      ],
+      "process": [
+        "Scope call — we agree what the audit covers and why",
+        "Documentation review — we look at what you already have",
+        "Fieldwork — testing, sampling and interviews",
+        "Reporting — a written report with findings and fixes"
+      ],
+      "faq": [
+        { "q": "How long does an audit take?", "a": "A small business audit runs 2–3 weeks. Larger engagements are scoped individually." },
+        { "q": "Do you work with banks and regulators?", "a": "Yes — reports are formatted to be accepted by lenders, boards and regulators." },
+        { "q": "Is this confidential?", "a": "Every engagement is under strict confidentiality. We sign NDAs before starting." },
+        { "q": "What do you need from me to start?", "a": "A short call, then access to your records. We will send a document checklist." }
+      ]
+    },
+    {
+      "slug": "houses",
+      "title": "Houses",
+      "summary": "Buying, selling and letting of residential homes — verified titles, clean transfers.",
+      "tagline": "Homes, verified before you sign.",
+      "intro": "We connect serious buyers with verified sellers — and we check everything before money changes hands. Title, encumbrances, rates clearance, the lot. No surprises after the deposit.",
+      "included": [
+        "Residential property search and shortlisting",
+        "Title verification and search",
+        "Valuation and price negotiation",
+        "Sale agreement and conveyancing support",
+        "Transfer and registration follow-up",
+        "Letting and property management referral"
+      ],
+      "process": [
+        "Brief — what you need, budget and area",
+        "Shortlist — verified options, no time wasters",
+        "Viewings — arranged and accompanied",
+        "Close — agreement, transfer and handover"
+      ],
+      "faq": [
+        { "q": "Do you charge buyers?", "a": "We charge a small engagement fee and a success commission on completion. Full terms in writing before we start." },
+        { "q": "Can you verify land titles?", "a": "Yes — we run a land search at the relevant registry and review the results with you." },
+        { "q": "How long does a house purchase take?", "a": "Typically 30–90 days from agreement to transfer, depending on the registry." },
+        { "q": "Do you handle leases?", "a": "Yes — residential leases and tenancy agreements, drafted and reviewed." }
+      ]
+    },
+    {
+      "slug": "land",
+      "title": "Land",
+      "summary": "Prime plots and agricultural land, with due diligence on ownership and encumbrances.",
+      "tagline": "Land you can build on without doubt.",
+      "intro": "Land is the most common place people lose money in Kenya. Our job is to make sure you don't. We check the title, the history, the neighbours, the zoning and the access — before you commit a shilling.",
+      "included": [
+        "Land sourcing and site identification",
+        "Title search and ownership verification",
+        "Encumbrance and dispute checks",
+        "Zoning and land use advisory",
+        "Sale agreement and transfer",
+        "Subdivision and survey coordination"
+      ],
+      "process": [
+        "Brief — area, budget, intended use",
+        "Shortlist — verified plots only",
+        "Site visits — accompanied, with documentation on hand",
+        "Close — agreement, transfer and registration"
+      ],
+      "faq": [
+        { "q": "How do you verify a title?", "a": "An official land search at the relevant registry, plus a review of any historical transfers and disputes." },
+        { "q": "What if a plot has a dispute?", "a": "We flag it and advise you not to proceed, or we help you structure a conditional deal." },
+        { "q": "Do you handle subdivision?", "a": "Yes — coordination with licensed surveyors and the registry." },
+        { "q": "Can you help with agricultural land?", "a": "Yes — including soil classification checks and access road review." }
+      ]
+    },
+    {
+      "slug": "motor-vehicles",
+      "title": "Motor Vehicles",
+      "summary": "Sale and purchase of cars and commercial vehicles, with inspection and transfer support.",
+      "tagline": "Cars bought and sold on facts, not guesses.",
+      "intro": "Whether you are buying your next car or selling one you no longer need, we run the inspection, the paperwork, the transfer and the logbook — so you don't get stuck mid-deal.",
+      "included": [
+        "Vehicle sourcing and shortlisting",
+        "Pre-purchase inspection coordination",
+        "Logbook and ownership verification",
+        "Sale agreement and transfer",
+        "Insurance and financing referral",
+        "Import and clearance support (on request)"
+      ],
+      "process": [
+        "Brief — make, model, budget",
+        "Inspect — pre-purchase check by a mechanic we trust",
+        "Agree — price, terms, transfer",
+        "Handover — logbook, insurance, keys"
+      ],
+      "faq": [
+        { "q": "Do you inspect the cars?", "a": "Yes — every vehicle is checked by a mechanic before purchase. We do not list cars we have not seen." },
+        { "q": "Can you help me sell my car?", "a": "Yes — we list it, market it, screen buyers and handle the transfer." },
+        { "q": "Do you handle imports?", "a": "Yes, on request. We coordinate clearing, duty and registration." },
+        { "q": "Is financing available?", "a": "We refer to asset finance partners. Terms depend on the lender." }
+      ]
+    },
+    {
+      "slug": "business-sales",
+      "title": "Business Sales",
+      "summary": "Sale and acquisition of running businesses — valuation, negotiation and handover.",
+      "tagline": "Businesses sold with the numbers straight.",
+      "intro": "A business sale is not a car sale. We value properly, prepare the disclosure pack, run diligence on both sides, and stay to handover — because the deal does not end when money moves.",
+      "included": [
+        "Business valuation and pricing strategy",
+        "Buyer screening and matching",
+        "Due diligence pack preparation",
+        "Negotiation and deal structuring",
+        "Asset and share purchase agreements",
+        "Transition and handover planning"
+      ],
+      "process": [
+        "Value — what is the business worth and why",
+        "Prepare — disclosure pack, financials, contracts",
+        "Match — qualified buyers, not browsers",
+        "Close — agreements, transfer, handover"
+      ],
+      "faq": [
+        { "q": "What types of businesses do you handle?", "a": "SMEs, retail, hospitality, service businesses and small manufacturing. Larger deals referred to partners." },
+        { "q": "How long does a sale take?", "a": "3–6 months from listing to close, depending on readiness." },
+        { "q": "Do you handle buyer-side work?", "a": "Yes — acquisition advisory, valuation checks and diligence." },
+        { "q": "Is my business confidential?", "a": "Yes. Listings are blind to the public. Buyer details shared only with signed NDA." }
+      ]
+    },
+    {
+      "slug": "legal-consultancy",
+      "title": "Legal Consultancy",
+      "summary": "Contracts, conveyancing, disputes and general legal advisory for individuals and businesses.",
+      "tagline": "Legal clarity, before and after signatures.",
+      "intro": "Working with vetted advocates, we handle the legal side of the transactions we advise on — and general legal work for individuals and businesses. One team, no gap between the deal and the paperwork.",
+      "included": [
+        "Contract drafting and review",
+        "Conveyancing and property transfers",
+        "Company formation and compliance",
+        "Employment and HR documents",
+        "Dispute resolution and mediation",
+        "General advisory and legal opinions"
+      ],
+      "process": [
+        "Consult — understand the issue and options",
+        "Advise — a clear written opinion with risks",
+        "Draft — agreements, filings, notices",
+        "Represent — negotiate, file, appear where needed"
+      ],
+      "faq": [
+        { "q": "Are you a law firm?", "a": "We are a consultancy. Legal work is done with vetted advocates we work with regularly." },
+        { "q": "What does an initial consult cost?", "a": "First 30-minute call is free. Fixed fee for follow-up work, agreed in writing." },
+        { "q": "Do you handle court cases?", "a": "We coordinate with advocates on litigation. We do not appear in court directly." },
+        { "q": "Is everything confidential?", "a": "Yes — full advocate-client privilege applies through our partner advocates." }
+      ]
+    },
+    {
+      "slug": "psychology-consultancy",
+      "title": "Psychology Consultancy",
+      "summary": "Confidential counselling, workplace wellness and organisational psychology advisory.",
+      "tagline": "Clarity, care and confidentiality.",
+      "intro": "Counselling for individuals, wellness programmes for organisations, and psychology advisory for teams. Everything is confidential, evidence-based and led by a qualified practitioner.",
+      "included": [
+        "Individual counselling and coaching",
+        "Couples and family sessions",
+        "Workplace wellness programmes",
+        "Stress, burnout and resilience workshops",
+        "Team and leadership assessments",
+        "Organisational psychology advisory"
+      ],
+      "process": [
+        "Reach out — book a session or a workplace consultation",
+        "Assessment — understand the situation",
+        "Plan — an agreed path forward",
+        "Sessions — held in person or online"
+      ],
+      "faq": [
+        { "q": "Is it confidential?", "a": "Completely. Everything shared is between you and the practitioner." },
+        { "q": "Do you do online sessions?", "a": "Yes — video sessions are available for individual work." },
+        { "q": "How many sessions do I need?", "a": "It varies. We agree a scope at the start and review regularly." },
+        { "q": "Do you work with companies?", "a": "Yes — workplace wellness, workshops and organisational advisory." }
+      ]
+    }
+  ]
+}

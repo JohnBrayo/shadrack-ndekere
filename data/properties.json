@@ -1,0 +1,55 @@
+{
+  "items": [
+    {
+      "slug": "4-bedroom-maisonette-kiambu",
+      "title": "4-Bedroom Maisonette",
+      "category": "house",
+      "categoryLabel": "House",
+      "county": "Kiambu",
+      "location": "Kiambu · Kenya",
+      "price": 18500000,
+      "priceFormatted": "KES 18,500,000",
+      "specs": ["4 Bed", "3 Bath", "0.25 Acre"],
+      "description": "Spacious four-bedroom maisonette on a quarter acre in a gated compound. All rooms ensuite, DSQ, borehole and solar water heating. Ready title, clean transfer.",
+      "photos": [],
+      "video": null,
+      "status": "available",
+      "featured": true,
+      "dateAdded": "2026-12-20"
+    },
+    {
+      "slug": "half-acre-kitengela",
+      "title": "Half-Acre Residential Plot",
+      "category": "land",
+      "categoryLabel": "Land",
+      "county": "Kajiado",
+      "location": "Kitengela · Kajiado",
+      "price": 3200000,
+      "priceFormatted": "KES 3,200,000",
+      "specs": ["Title Ready", "Road Access", "0.5 Acre"],
+      "description": "Prime half-acre plot in a fast-developing area. Clean title, surveyed and beaconed, road access and water nearby. Ideal for a family home.",
+      "photos": [],
+      "video": null,
+      "status": "available",
+      "featured": true,
+      "dateAdded": "2026-12-20"
+    },
+    {
+      "slug": "toyota-hilux-2019",
+      "title": "Toyota Hilux 2019",
+      "category": "car",
+      "categoryLabel": "Motor Vehicle",
+      "county": "Nairobi",
+      "location": "Nairobi · Kenya",
+      "price": 4100000,
+      "priceFormatted": "KES 4,100,000",
+      "specs": ["Diesel", "68,000 km", "4WD"],
+      "description": "Single-owner Hilux double cab, 2019, 68,000 km, diesel, 4WD. Full service history, clean logbook, ready for transfer. Inspection report available on request.",
+      "photos": [],
+      "video": null,
+      "status": "available",
+      "featured": true,
+      "dateAdded": "2026-12-20"
+    }
+  ]
+}

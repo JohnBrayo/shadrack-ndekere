@@ -1,0 +1,25 @@
+{
+  "items": [
+    {
+      "title": "Featured Tour",
+      "subtitle": "4-Bedroom Maisonette · Kiambu",
+      "type": "video",
+      "url": "",
+      "thumb": ""
+    },
+    {
+      "title": "Client Story",
+      "subtitle": "Land Transfer · Kajiado",
+      "type": "video",
+      "url": "",
+      "thumb": ""
+    },
+    {
+      "title": "Insight",
+      "subtitle": "Why Audits Fail",
+      "type": "video",
+      "url": "",
+      "thumb": ""
+    }
+  ]
+}

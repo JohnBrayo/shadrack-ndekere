@@ -1,0 +1,96 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "properties"
+    label: "Property Listings"
+    files:
+      - name: "properties"
+        label: "All Listings"
+        file: "data/properties.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Listings"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.location}}"
+            fields:
+              - { name: "slug", label: "URL slug (lowercase, hyphens, no spaces)", widget: "string", required: true }
+              - { name: "title", label: "Title", widget: "string", required: true }
+              - name: "category"
+                label: "Category"
+                widget: "select"
+                options:
+                  - { label: "House", value: "house" }
+                  - { label: "Land", value: "land" }
+                  - { label: "Motor Vehicle", value: "car" }
+                  - { label: "Business", value: "business" }
+              - { name: "categoryLabel", label: "Category label (for display)", widget: "string" }
+              - { name: "county", label: "County", widget: "string" }
+              - { name: "location", label: "Location (e.g. Kiambu · Kenya)", widget: "string" }
+              - { name: "price", label: "Price (number, no commas)", widget: "number" }
+              - { name: "priceFormatted", label: "Price (display, e.g. KES 18,500,000)", widget: "string" }
+              - { name: "specs", label: "Specs (e.g. 4 Bed, 3 Bath)", widget: "list", field: { name: "spec", label: "Spec", widget: "string" }, required: false }
+              - { name: "description", label: "Description", widget: "text", required: false }
+              - { name: "photos", label: "Photos", widget: "list", field: { name: "photo", label: "Photo", widget: "image" }, required: false }
+              - { name: "video", label: "Video URL (optional)", widget: "string", required: false }
+              - name: "status"
+                label: "Status"
+                widget: "select"
+                options: ["available", "offer", "sold"]
+                default: "available"
+              - { name: "featured", label: "Featured on homepage?", widget: "boolean", default: false }
+              - { name: "dateAdded", label: "Date added", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD" }
+
+  - name: "media"
+    label: "Media Centre"
+    files:
+      - name: "media"
+        label: "All Media"
+        file: "data/media.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Media items"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { name: "title", label: "Title", widget: "string" }
+              - { name: "subtitle", label: "Subtitle", widget: "string", required: false }
+              - name: "type"
+                label: "Type"
+                widget: "select"
+                options: ["video", "photo"]
+              - { name: "url", label: "Link (YouTube, Vimeo, or photo URL)", widget: "string", required: false }
+              - { name: "thumb", label: "Thumbnail image", widget: "image", required: false }
+
+  - name: "services"
+    label: "Services"
+    files:
+      - name: "services"
+        label: "All Services"
+        file: "data/services.json"
+        format: "json"
+        fields:
+          - name: "items"
+            label: "Services"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - { name: "slug", label: "Slug", widget: "string", required: true }
+              - { name: "title", label: "Title", widget: "string", required: true }
+              - { name: "summary", label: "Summary (shown on cards)", widget: "text", required: true }
+              - { name: "tagline", label: "Tagline (shown on detail page)", widget: "string", required: true }
+              - { name: "intro", label: "Intro paragraph", widget: "text", required: true }
+              - { name: "included", label: "What's included", widget: "list", field: { name: "item", label: "Item", widget: "string" } }
+              - { name: "process", label: "Process steps", widget: "list", field: { name: "step", label: "Step", widget: "string" } }
+              - name: "faq"
+                label: "FAQ"
+                widget: "list"
+                fields:
+                  - { name: "q", label: "Question", widget: "string" }
+                  - { name: "a", label: "Answer", widget: "text" }
